@@ -41,7 +41,6 @@
 | Project | Description |
 | :-- | :-- |
 | 👁️ [**FerrisEye**](https://github.com/V037/FerrisEye) | Fast template-matching image recognition — find an image on screen in milliseconds. Rust crate, Python extension and C DLL, with Windows screen capture + OCR. |
-| 🖼️ [**RustyFrame**](https://github.com/V037/RustyFrame) | A modern, lightweight, frameless desktop canvas & floating shortcut manager. |
 | 🖱️ [**RustyClicker**](https://github.com/V037/RustyClicker) | A modern, lightweight auto clicker with image detection. |
 
 </div>
