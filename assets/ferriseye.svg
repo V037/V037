@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="320" viewBox="0 0 670 320">
+<style>
+  .sans { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+  @keyframes blink { 0%, 49% { opacity: 1 } 50%, 100% { opacity: 0 } }
+  @keyframes pulse { 0%, 100% { opacity: .25 } 50% { opacity: 1 } }
+
+  .scan { animation: scan 4s ease-in-out infinite; }
+  @keyframes scan {
+    0% { transform: translate(60px, 80px) } 30% { transform: translate(300px, 110px) }
+    55% { transform: translate(170px, 70px) } 75%, 100% { transform: translate(488px, 114px) } }
+  .lock { animation: lock 4s ease-in-out infinite; }
+  @keyframes lock { 0%, 74% { opacity: 0 } 78%, 96% { opacity: 1 } 100% { opacity: 0 } }
+  .ms { animation: lock 4s ease-in-out infinite; }
+
+</style>
+<defs>
+  <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="1" fill="#56F0C1" opacity=".07"/>
+  </pattern>
+</defs>
+<rect width="670" height="320" fill="#0a0e0d"/>
+<rect width="670" height="320" fill="url(#dots)"/>
+<rect x="60" y="84" width="120" height="60" rx="4" fill="#111a18" stroke="#1a2523"/>
+<rect x="196" y="84" width="90" height="26" rx="4" fill="#111a18" stroke="#1a2523"/>
+<rect x="196" y="118" width="90" height="26" rx="4" fill="#111a18" stroke="#1a2523"/>
+<rect x="302" y="84" width="140" height="60" rx="4" fill="#111a18" stroke="#1a2523"/>
+<rect x="60" y="152" width="200" height="10" rx="4" fill="#111a18" stroke="#1a2523"/>
+<rect x="276" y="152" width="166" height="10" rx="4" fill="#111a18" stroke="#1a2523"/>
+<rect x="458" y="84" width="60" height="60" rx="4" fill="#111a18" stroke="#1a2523"/>
+<rect x="470" y="96" width="36" height="36" rx="4" fill="#1f5a49"/>
+<path d="M478 122 l8 -10 l6 6 l6 -8 l6 12 z" fill="#56F0C1"/>
+<g class="lock"><path d="M462 98 v-10 h10 M504 88 h10 v10 M514 130 v10 h-10 M472 140 h-10 v-10" fill="none" stroke="#56F0C1" stroke-width="3"/></g>
+<text class="ms mono" x="462" y="182" font-size="14" fill="#56F0C1">match 0.99 · 3ms</text>
+<g class="scan"><circle r="16" fill="none" stroke="#56F0C1" stroke-width="2" opacity=".9"/><path d="M-26 0 h14 M12 0 h14 M0 -26 v14 M0 12 v14" stroke="#56F0C1" stroke-width="2"/></g>
+<text x="36" y="214" class="sans" font-size="34" font-weight="700" fill="#e9f6f2">FerrisEye</text>
+<text x="36" y="248" class="sans" font-size="19" fill="#7d8f8a">Find an image on screen in milliseconds.</text>
+<text x="36" y="274" class="sans" font-size="19" fill="#7d8f8a">Rust crate, Python extension, C DLL + OCR.</text>
+<rect x="598.8" y="28" width="39.2" height="28" rx="14" fill="none" stroke="#1f5a49"/>
+<text x="618.4" y="47" class="mono" font-size="13" fill="#56F0C1" text-anchor="middle">OCR</text>
+<rect x="526.4" y="28" width="64.4" height="28" rx="14" fill="none" stroke="#1f5a49"/>
+<text x="558.6" y="47" class="mono" font-size="13" fill="#56F0C1" text-anchor="middle">Python</text>
+<rect x="470.79999999999995" y="28" width="47.6" height="28" rx="14" fill="none" stroke="#1f5a49"/>
+<text x="494.59999999999997" y="47" class="mono" font-size="13" fill="#56F0C1" text-anchor="middle">Rust</text>
+<text x="36" y="48" class="mono" font-size="13" fill="#7d8f8a">↗ open repo</text>
+<rect x=".5" y=".5" width="669" height="319" fill="none" stroke="#1a2523"/>
+</svg>

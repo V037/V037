@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="400" viewBox="0 0 1340 400">
+<style>
+  .sans { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+  @keyframes blink { 0%, 49% { opacity: 1 } 50%, 100% { opacity: 0 } }
+  @keyframes pulse { 0%, 100% { opacity: .25 } 50% { opacity: 1 } }
+
+  .trace { fill: none; stroke: #1f5a49; stroke-width: 2; }
+  .spark { fill: none; stroke: #56F0C1; stroke-width: 3; stroke-linecap: round;
+           stroke-dasharray: 26 1400; animation: run linear infinite; filter: drop-shadow(0 0 4px #56F0C1); }
+  @keyframes run { from { stroke-dashoffset: 1426 } to { stroke-dashoffset: 0 } }
+  .wave { animation: scroll 4s linear infinite; }
+  @keyframes scroll { from { transform: translateX(0) } to { transform: translateX(-200px) } }
+  .cursor { animation: blink 1s step-end infinite; }
+  .led { animation: pulse 1.6s ease-in-out infinite; }
+  .led2 { animation: pulse 1.6s ease-in-out .8s infinite; }
+  .fade { animation: rise .9s ease-out both; }
+  .fade2 { animation: rise .9s ease-out .25s both; }
+  .fade3 { animation: rise .9s ease-out .5s both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+
+</style>
+<defs>
+  <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="1" fill="#56F0C1" opacity=".07"/>
+  </pattern>
+</defs>
+<rect width="1340" height="400" fill="#0a0e0d"/>
+<rect width="1340" height="400" fill="url(#dots)"/>
+<path class="trace" d="M0 70 H260 L300 110 H700 L723 133 H916"/>
+<path class="spark" d="M0 70 H260 L300 110 H700 L723 133 H916" style="animation-duration:5s;animation-delay:-0.0s"/>
+<path class="trace" d="M0 340 H200 L225 315 H460 L485 340 H760 L800 300 V273 H916"/>
+<path class="spark" d="M0 340 H200 L225 315 H460 L485 340 H760 L800 300 V273 H916" style="animation-duration:6s;animation-delay:-0.7s"/>
+<path class="trace" d="M1340 70 H1260 L1230 100 V133 H1184"/>
+<path class="spark" d="M1340 70 H1260 L1230 100 V133 H1184" style="animation-duration:4.5s;animation-delay:-1.4s"/>
+<path class="trace" d="M1340 189 H1184"/>
+<path class="spark" d="M1340 189 H1184" style="animation-duration:3.5s;animation-delay:-2.0999999999999996s"/>
+<path class="trace" d="M1340 340 H1260 L1230 310 V273 H1184"/>
+<path class="spark" d="M1340 340 H1260 L1230 310 V273 H1184" style="animation-duration:5.5s;animation-delay:-2.8s"/>
+<path class="trace" d="M1041 0 V96"/>
+<path class="spark" d="M1041 0 V96" style="animation-duration:3s;animation-delay:-3.5s"/>
+<path class="trace" d="M1069 400 V314"/>
+<path class="spark" d="M1069 400 V314" style="animation-duration:3.2s;animation-delay:-4.199999999999999s"/>
+<rect x="952" y="96" width="10" height="14" fill="#1f5a49"/>
+<rect x="952" y="300" width="10" height="14" fill="#1f5a49"/>
+<rect x="980" y="96" width="10" height="14" fill="#1f5a49"/>
+<rect x="980" y="300" width="10" height="14" fill="#1f5a49"/>
+<rect x="1008" y="96" width="10" height="14" fill="#1f5a49"/>
+<rect x="1008" y="300" width="10" height="14" fill="#1f5a49"/>
+<rect x="1036" y="96" width="10" height="14" fill="#1f5a49"/>
+<rect x="1036" y="300" width="10" height="14" fill="#1f5a49"/>
+<rect x="1064" y="96" width="10" height="14" fill="#1f5a49"/>
+<rect x="1064" y="300" width="10" height="14" fill="#1f5a49"/>
+<rect x="1092" y="96" width="10" height="14" fill="#1f5a49"/>
+<rect x="1092" y="300" width="10" height="14" fill="#1f5a49"/>
+<rect x="1120" y="96" width="10" height="14" fill="#1f5a49"/>
+<rect x="1120" y="300" width="10" height="14" fill="#1f5a49"/>
+<rect x="1148" y="96" width="10" height="14" fill="#1f5a49"/>
+<rect x="1148" y="300" width="10" height="14" fill="#1f5a49"/>
+<rect x="916" y="128" width="14" height="10" fill="#1f5a49"/>
+<rect x="1170" y="128" width="14" height="10" fill="#1f5a49"/>
+<rect x="916" y="156" width="14" height="10" fill="#1f5a49"/>
+<rect x="1170" y="156" width="14" height="10" fill="#1f5a49"/>
+<rect x="916" y="184" width="14" height="10" fill="#1f5a49"/>
+<rect x="1170" y="184" width="14" height="10" fill="#1f5a49"/>
+<rect x="916" y="212" width="14" height="10" fill="#1f5a49"/>
+<rect x="1170" y="212" width="14" height="10" fill="#1f5a49"/>
+<rect x="916" y="240" width="14" height="10" fill="#1f5a49"/>
+<rect x="1170" y="240" width="14" height="10" fill="#1f5a49"/>
+<rect x="916" y="268" width="14" height="10" fill="#1f5a49"/>
+<rect x="1170" y="268" width="14" height="10" fill="#1f5a49"/>
+<rect x="930" y="110" width="240" height="190" rx="10" fill="#0f1716" stroke="#1f5a49" stroke-width="2"/>
+<circle cx="952" cy="132" r="6" fill="none" stroke="#1f5a49" stroke-width="2"/>
+<text x="1050.0" y="218" class="mono" font-size="46" font-weight="700" fill="#56F0C1" text-anchor="middle" letter-spacing="4">V037</text>
+<text x="1050.0" y="250" class="mono" font-size="13" fill="#7d8f8a" text-anchor="middle" letter-spacing="2">MCU · REV 2026</text>
+<circle class="led" cx="1146" cy="134" r="6" fill="#56F0C1" style="filter:drop-shadow(0 0 6px #56F0C1)"/>
+<circle class="led2" cx="1126" cy="134" r="6" fill="#ff5f6d" style="filter:drop-shadow(0 0 6px #ff5f6d)"/>
+<g class="fade"><text x="64" y="150" class="mono" font-size="20" fill="#56F0C1">&gt; hello, world<tspan class="cursor">_</tspan></text></g>
+<g class="fade2"><text x="60" y="232" class="sans" font-size="84" font-weight="700" fill="#e9f6f2" letter-spacing="-1">Valentino</text></g>
+<g class="fade3"><text x="64" y="276" class="mono" font-size="18" fill="#7d8f8a" letter-spacing="3">ELECTRONICS · ROBOTICS · PROGRAMMING</text></g>
+<line x1="0" y1="372" x2="1340" y2="372" stroke="#1a2523"/>
+<g class="wave"><polyline points="0,372.0 4,372.9 8,374.2 12,375.5 16,376.8 20,377.8 24,378.2 28,378.1 32,377.5 36,376.5 40,375.5 44,374.6 48,374.1 52,374.1 56,374.6 60,375.5 64,376.5 68,377.5 72,378.1 76,378.2 80,377.8 84,376.8 88,375.5 92,374.2 96,372.9 100,372.0 104,371.4 108,371.2 112,371.1 116,371.0 120,370.7 124,370.0 128,368.9 132,367.4 136,365.7 140,364.1 144,362.8 148,362.1 152,362.1 156,362.8 160,364.1 164,365.7 168,367.4 172,368.9 176,370.0 180,370.7 184,371.0 188,371.1 192,371.2 196,371.4 200,372.0 204,372.9 208,374.2 212,375.5 216,376.8 220,377.8 224,378.2 228,378.1 232,377.5 236,376.5 240,375.5 244,374.6 248,374.1 252,374.1 256,374.6 260,375.5 264,376.5 268,377.5 272,378.1 276,378.2 280,377.8 284,376.8 288,375.5 292,374.2 296,372.9 300,372.0 304,371.4 308,371.2 312,371.1 316,371.0 320,370.7 324,370.0 328,368.9 332,367.4 336,365.7 340,364.1 344,362.8 348,362.1 352,362.1 356,362.8 360,364.1 364,365.7 368,367.4 372,368.9 376,370.0 380,370.7 384,371.0 388,371.1 392,371.2 396,371.4 400,372.0 404,372.9 408,374.2 412,375.5 416,376.8 420,377.8 424,378.2 428,378.1 432,377.5 436,376.5 440,375.5 444,374.6 448,374.1 452,374.1 456,374.6 460,375.5 464,376.5 468,377.5 472,378.1 476,378.2 480,377.8 484,376.8 488,375.5 492,374.2 496,372.9 500,372.0 504,371.4 508,371.2 512,371.1 516,371.0 520,370.7 524,370.0 528,368.9 532,367.4 536,365.7 540,364.1 544,362.8 548,362.1 552,362.1 556,362.8 560,364.1 564,365.7 568,367.4 572,368.9 576,370.0 580,370.7 584,371.0 588,371.1 592,371.2 596,371.4 600,372.0 604,372.9 608,374.2 612,375.5 616,376.8 620,377.8 624,378.2 628,378.1 632,377.5 636,376.5 640,375.5 644,374.6 648,374.1 652,374.1 656,374.6 660,375.5 664,376.5 668,377.5 672,378.1 676,378.2 680,377.8 684,376.8 688,375.5 692,374.2 696,372.9 700,372.0 704,371.4 708,371.2 712,371.1 716,371.0 720,370.7 724,370.0 728,368.9 732,367.4 736,365.7 740,364.1 744,362.8 748,362.1 752,362.1 756,362.8 760,364.1 764,365.7 768,367.4 772,368.9 776,370.0 780,370.7 784,371.0 788,371.1 792,371.2 796,371.4 800,372.0 804,372.9 808,374.2 812,375.5 816,376.8 820,377.8 824,378.2 828,378.1 832,377.5 836,376.5 840,375.5 844,374.6 848,374.1 852,374.1 856,374.6 860,375.5 864,376.5 868,377.5 872,378.1 876,378.2 880,377.8 884,376.8 888,375.5 892,374.2 896,372.9 900,372.0 904,371.4 908,371.2 912,371.1 916,371.0 920,370.7 924,370.0 928,368.9 932,367.4 936,365.7 940,364.1 944,362.8 948,362.1 952,362.1 956,362.8 960,364.1 964,365.7 968,367.4 972,368.9 976,370.0 980,370.7 984,371.0 988,371.1 992,371.2 996,371.4 1000,372.0 1004,372.9 1008,374.2 1012,375.5 1016,376.8 1020,377.8 1024,378.2 1028,378.1 1032,377.5 1036,376.5 1040,375.5 1044,374.6 1048,374.1 1052,374.1 1056,374.6 1060,375.5 1064,376.5 1068,377.5 1072,378.1 1076,378.2 1080,377.8 1084,376.8 1088,375.5 1092,374.2 1096,372.9 1100,372.0 1104,371.4 1108,371.2 1112,371.1 1116,371.0 1120,370.7 1124,370.0 1128,368.9 1132,367.4 1136,365.7 1140,364.1 1144,362.8 1148,362.1 1152,362.1 1156,362.8 1160,364.1 1164,365.7 1168,367.4 1172,368.9 1176,370.0 1180,370.7 1184,371.0 1188,371.1 1192,371.2 1196,371.4 1200,372.0 1204,372.9 1208,374.2 1212,375.5 1216,376.8 1220,377.8 1224,378.2 1228,378.1 1232,377.5 1236,376.5 1240,375.5 1244,374.6 1248,374.1 1252,374.1 1256,374.6 1260,375.5 1264,376.5 1268,377.5 1272,378.1 1276,378.2 1280,377.8 1284,376.8 1288,375.5 1292,374.2 1296,372.9 1300,372.0 1304,371.4 1308,371.2 1312,371.1 1316,371.0 1320,370.7 1324,370.0 1328,368.9 1332,367.4 1336,365.7 1340,364.1 1344,362.8 1348,362.1 1352,362.1 1356,362.8 1360,364.1 1364,365.7 1368,367.4 1372,368.9 1376,370.0 1380,370.7 1384,371.0 1388,371.1 1392,371.2 1396,371.4 1400,372.0 1404,372.9 1408,374.2 1412,375.5 1416,376.8 1420,377.8 1424,378.2 1428,378.1 1432,377.5 1436,376.5 1440,375.5 1444,374.6 1448,374.1 1452,374.1 1456,374.6 1460,375.5 1464,376.5 1468,377.5 1472,378.1 1476,378.2 1480,377.8 1484,376.8 1488,375.5 1492,374.2 1496,372.9 1500,372.0 1504,371.4 1508,371.2 1512,371.1 1516,371.0 1520,370.7 1524,370.0 1528,368.9 1532,367.4 1536,365.7 1540,364.1 1544,362.8 1548,362.1 1552,362.1 1556,362.8" fill="none" stroke="#56F0C1" stroke-width="2" opacity=".8" style="filter:drop-shadow(0 0 3px #56F0C1)"/></g>
+<rect x=".5" y=".5" width="1339" height="399" fill="none" stroke="#1a2523"/>
+</svg>
